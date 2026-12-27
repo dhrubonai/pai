@@ -18,6 +18,8 @@ PAI is a free app to watch movies, web series, and anime for free. Just open the
 
 We don't host anything. All movies, shows, and anime come from third-party sources. PAI only helps you find and watch them in one simple place.
 
+Works on Android 10 and above. We work on it every day to make it better.
+
 ## Screenshots
 
 <p align="center">
