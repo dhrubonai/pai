@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dhrubonai/pai/releases/download/v0.0.1/PAI-1.0.1.apk">
+  <a href="https://github.com/dhrubonai/pai/releases/latest">
     <img src="https://img.shields.io/badge/Download_for_64--bit_phones-APK-brightgreen?style=for-the-badge&logo=android&logoColor=white" alt="Download for 64-bit phones" width="340" />
   </a>
 </p>
