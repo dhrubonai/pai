@@ -1,2 +1,29 @@
-# pai
-PAI app
+<p align="center">
+  <img src="screenshots/37213_12_1zyx.png" alt="PAI logo" width="160" />
+</p>
+
+# PAI
+
+PAI is a free app to watch movies, web series, and anime for free. Just open the app, pick something you like, and enjoy.
+
+We don't host anything. All movies, shows, and anime come from third-party sources. PAI only helps you find and watch them in one simple place.
+
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/37261_7_932l.png" alt="Home" width="180" />
+  <img src="screenshots/37249_10_vmuh.png" alt="Browse" width="180" />
+  <img src="screenshots/37248_11_ahyu.png" alt="Schedule" width="180" />
+  <img src="screenshots/37250_9_ueyf.png" alt="My List" width="180" />
+  <img src="screenshots/37251_8_4es5.png" alt="You" width="180" />
+</p>
+
+## Support us
+
+If you like PAI, please support us. It helps us keep the app free and make it better.
+
+[![Help Us](https://img.shields.io/badge/Help_Us-Support-2f2f2f?style=for-the-badge)](https://www.supportkori.com/dhrubomorse)
+
+<p align="center">
+  <img src="https://media.tenor.com/TAPA7FC6Te0AAAAM/anime-heart-touching.gif" alt="Cute anime GIF" width="220" />
+</p>
