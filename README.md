@@ -3,10 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dhrubonai/pai/releases/latest">
+  <a href="https://github.com/dhrubonai/pai/releases/latest/download/PAI-1.0.2.apk">
     <img src="https://img.shields.io/badge/Download_for_64--bit_phones-APK-brightgreen?style=for-the-badge&logo=android&logoColor=white" alt="Download for 64-bit phones" width="340" />
   </a>
 </p>
+
+<!-- Future releases: name the APK asset PAI.apk (fixed name) and change the download link above to https://github.com/dhrubonai/pai/releases/latest/download/PAI.apk so it keeps working. -->
 
 <p align="center">32-bit phone version is in the works / coming soon.</p>
 
