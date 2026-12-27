@@ -8,7 +8,7 @@
   </a>
 </p>
 
-<p align="center">32-bit phone version kaj cholteche / coming soon.</p>
+<p align="center">32-bit phone version is in the works / coming soon.</p>
 
 # PAI
 
@@ -35,3 +35,5 @@ If you like PAI, please support us. It helps us keep the app free and make it be
 <p align="center">
   <img src="https://media.tenor.com/TAPA7FC6Te0AAAAM/anime-heart-touching.gif" alt="Cute anime GIF" width="220" />
 </p>
+
+<p align="center">⭐ If you like the app, give this repo a star.</p>
