@@ -2,6 +2,14 @@
   <img src="screenshots/37213_12_1zyx.png" alt="PAI logo" width="160" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/dhrubonai/pai/releases/download/v0.0.1/PAI-1.0.1.apk">
+    <img src="https://img.shields.io/badge/Download_for_64--bit_phones-APK-brightgreen?style=for-the-badge&logo=android&logoColor=white" alt="Download for 64-bit phones" width="340" />
+  </a>
+</p>
+
+<p align="center">32-bit phone version kaj cholteche / coming soon.</p>
+
 # PAI
 
 PAI is a free app to watch movies, web series, and anime for free. Just open the app, pick something you like, and enjoy.
