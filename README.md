@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dhrubonai/pai/releases/latest/download/PAI-1.0.3.apk">
+  <a href="https://github.com/dhrubonai/pai/releases/download/v1.0.4/PAI-1.0.4.apk">
     <img src="https://img.shields.io/badge/Download_for_64--bit_phones-APK-brightgreen?style=for-the-badge&logo=android&logoColor=white" alt="Download for 64-bit phones" width="340" />
   </a>
 </p>
@@ -41,6 +41,3 @@ If you like PAI, please support us. It helps us keep the app free and make it be
 </p>
 
 <p align="center">⭐ If you like the app, give this repo a star.</p>
-
-
-
