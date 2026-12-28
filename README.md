@@ -41,3 +41,13 @@ If you like PAI, please support us. It helps us keep the app free and make it be
 </p>
 
 <p align="center">⭐ If you like the app, give this repo a star.</p>
+
+<p align="center">
+  <img src="https://media.tenor.com/SNEVrhfMOIAAAAAM/funny-anime.gif" alt="Cute anime thank you GIF" width="220" />
+</p>
+
+<p align="center">
+  <a href="https://t.me/dhrubo_moira_geche">
+    <img src="https://img.shields.io/badge/Join_our_community-Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Join our community" />
+  </a>
+</p>
